@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DeepSeek Page Translator</title>
+    <link rel="stylesheet" href="./popup.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="header">
+        <h1>DeepSeek Page Translator</h1>
+        <span id="stateBadge" class="badge">Idle</span>
+      </header>
+
+      <label class="field">
+        <span>DeepSeek API key</span>
+        <input id="apiKey" type="password" autocomplete="off" placeholder="sk-..." spellcheck="false">
+      </label>
+
+      <label class="field">
+        <span>Target language</span>
+        <select id="targetLanguage"></select>
+      </label>
+
+      <div class="progress" aria-label="Translation progress">
+        <div id="progressBar"></div>
+      </div>
+      <p id="statusText" class="status">Ready.</p>
+
+      <div class="actions">
+        <button id="translateBtn" class="primary" type="button">Traduzir página</button>
+        <button id="cancelBtn" type="button">Cancelar</button>
+        <button id="restoreBtn" type="button">Restaurar original</button>
+      </div>
+    </main>
+    <script type="module" src="./popup.js"></script>
+  </body>
+</html>

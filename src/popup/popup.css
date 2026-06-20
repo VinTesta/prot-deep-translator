@@ -1,0 +1,140 @@
+:root {
+  color-scheme: light dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f7f8fa;
+  color: #1c2127;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 340px;
+  margin: 0;
+  background: #f7f8fa;
+}
+
+.shell {
+  padding: 16px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.badge {
+  min-width: 52px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #e9edf2;
+  color: #384351;
+  text-align: center;
+  font-size: 12px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+input,
+select,
+button {
+  width: 100%;
+  min-height: 36px;
+  border: 1px solid #cbd3dc;
+  border-radius: 8px;
+  font: inherit;
+}
+
+input,
+select {
+  padding: 8px 10px;
+  background: #ffffff;
+  color: #1c2127;
+}
+
+.progress {
+  height: 8px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #e3e8ef;
+}
+
+#progressBar {
+  width: 0%;
+  height: 100%;
+  background: #2563eb;
+  transition: width 160ms ease;
+}
+
+.status {
+  min-height: 34px;
+  margin: 8px 0 12px;
+  color: #536170;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.actions .primary {
+  grid-column: 1 / -1;
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+button {
+  cursor: pointer;
+  background: #ffffff;
+  color: #1c2127;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root,
+  body {
+    background: #101318;
+    color: #eef2f6;
+  }
+
+  input,
+  select,
+  button {
+    background: #171c23;
+    border-color: #394353;
+    color: #eef2f6;
+  }
+
+  .badge,
+  .progress {
+    background: #252c36;
+  }
+
+  .status {
+    color: #a8b3c1;
+  }
+}
